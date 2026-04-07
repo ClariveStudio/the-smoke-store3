@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us | The Smoke Store</title>
+  <meta name="description" content="Get in touch with The Smoke Store - WhatsApp us or visit us in Bengaluru.">
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Mono:wght@400;700&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div id="age-modal" class="age-modal">
+    <div class="age-modal-content">
+      <div class="age-modal-logo">THE SMOKE STORE</div>
+      <p class="age-modal-text">You must be 21 or older to enter this site. This product contains nicotine and is not suitable for minors.</p>
+      <div class="age-modal-buttons">
+        <button class="btn btn-primary btn-enter">I am 21+</button>
+        <button class="btn btn-outline btn-exit">Exit</button>
+      </div>
+    </div>
+  </div>
+
+  <nav class="nav">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">THE SMOKE STORE</a>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="products.html">Products</a>
+        <a href="about.html">About</a>
+        <a href="blog.html">Blog</a>
+        <a href="contact.html" class="active">Contact</a>
+      </div>
+      <div class="nav-right">
+        <a href="https://instagram.com/thesmokestore.in" target="_blank" class="nav-social" aria-label="Instagram">
+          <i class="fab fa-instagram"></i>
+        </a>
+        <button class="btn btn-whatsapp btn-sm" data-whatsapp>
+          <i class="fab fa-whatsapp"></i>
+          <span class="hide-mobile">WhatsApp</span>
+        </button>
+        <div class="hamburger">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <div class="mobile-menu">
+    <a href="index.html">Home</a>
+    <a href="products.html">Products</a>
+    <a href="about.html">About</a>
+    <a href="blog.html">Blog</a>
+    <a href="contact.html">Contact</a>
+    <button class="btn btn-whatsapp" data-whatsapp>
+      <i class="fab fa-whatsapp"></i> WhatsApp
+    </button>
+  </div>
+
+  <section class="page-hero">
+    <h1 class="page-title">GET IN TOUCH</h1>
+    <p class="breadcrumb">
+      <a href="index.html">Home</a> / Contact
+    </p>
+  </section>
+
+  <div class="contact-ctas">
+    <div class="cta-card fade-in-up">
+      <i class="fab fa-whatsapp" style="color: var(--whatsapp-green);"></i>
+      <h3>WhatsApp Us</h3>
+      <p>Quick responses, always available. Chat with us directly on WhatsApp.</p>
+      <button class="btn btn-whatsapp" data-whatsapp>
+        <i class="fab fa-whatsapp"></i> Start Chat
+      </button>
+    </div>
+    <div class="cta-card fade-in-up">
+      <i class="fab fa-instagram" style="color: #e4405f;"></i>
+      <h3>Follow on Instagram</h3>
+      <p>Stay updated with new drops, flavors, and exclusive offers.</p>
+      <a href="https://instagram.com/thesmokestore.in" target="_blank" class="btn btn-outline">
+        <i class="fab fa-instagram"></i> Follow Us
+      </a>
+    </div>
+  </div>
+
+  <section class="contact-form-section">
+    <div class="contact-form fade-in-up">
+      <h2 style="font-family: var(--font-heading); font-size: clamp(1.25rem, 3vw, 1.5rem); font-weight: 700; margin-bottom: 1.5rem; text-align: center;">SEND US A MESSAGE</h2>
+      <form id="contact-form">
+        <div class="form-group">
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" placeholder="Your name" required>
+        </div>
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" placeholder="your@email.com" required>
+        </div>
+        <div class="form-group">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" placeholder="Tell us what you're looking for..." required></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary" style="width: 100%;">
+          <i class="fas fa-paper-plane"></i> Send Message
+        </button>
+      </form>
+    </div>
+  </section>
+
+  <div class="contact-info">
+    <h3>OUR LOCATION</h3>
+    <p>Bengaluru, Karnataka, India</p>
+    <p style="margin-top: 1rem;"><strong>Business Hours:</strong></p>
+    <p>Monday - Saturday: 10:00 AM - 9:00 PM</p>
+    <p>Sunday: Closed</p>
+  </div>
+
+  <footer class="footer">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <span class="footer-logo">THE SMOKE STORE</span>
+        <p class="footer-tagline">Elevate Your Experience</p>
+        <div class="footer-social">
+          <a href="https://instagram.com/thesmokestore.in" target="_blank" aria-label="Instagram">
+            <i class="fab fa-instagram"></i>
+          </a>
+          <a href="https://wa.me/919876543210" target="_blank" aria-label="WhatsApp">
+            <i class="fab fa-whatsapp"></i>
+          </a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <a href="index.html">Home</a>
+        <a href="products.html">Products</a>
+        <a href="about.html">About</a>
+        <a href="blog.html">Blog</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div class="footer-col">
+        <h4>Categories</h4>
+        <a href="products.html?category=disposable">Disposable</a>
+        <a href="products.html?category=pod">Pod Systems</a>
+        <a href="products.html?category=eliquid">E-Liquids</a>
+        <a href="products.html?category=accessories">Accessories</a>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <p>Bengaluru, Karnataka, India</p>
+        <p>+91 98765 43210</p>
+        <p>@thesmokestore.in</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p class="footer-disclaimer">© 2025 The Smoke Store. For adults 21+ only. This product contains nicotine and is addictive. Not for sale to minors. This website does not facilitate direct online purchase. All inquiries are handled via WhatsApp. The Smoke Store does not sell to minors.</p>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>

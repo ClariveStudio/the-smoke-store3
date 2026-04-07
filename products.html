@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Products | The Smoke Store</title>
+  <meta name="description" content="Browse our complete collection of premium vapes, disposables, pod systems, and e-liquids.">
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Mono:wght@400;700&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div id="age-modal" class="age-modal">
+    <div class="age-modal-content">
+      <div class="age-modal-logo">THE SMOKE STORE</div>
+      <p class="age-modal-text">You must be 21 or older to enter this site. This product contains nicotine and is not suitable for minors.</p>
+      <div class="age-modal-buttons">
+        <button class="btn btn-primary btn-enter">I am 21+</button>
+        <button class="btn btn-outline btn-exit">Exit</button>
+      </div>
+    </div>
+  </div>
+
+  <nav class="nav">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">THE SMOKE STORE</a>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="products.html" class="active">Products</a>
+        <a href="about.html">About</a>
+        <a href="blog.html">Blog</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div class="nav-right">
+        <a href="https://instagram.com/thesmokestore.in" target="_blank" class="nav-social" aria-label="Instagram">
+          <i class="fab fa-instagram"></i>
+        </a>
+        <button class="btn btn-whatsapp btn-sm" data-whatsapp>
+          <i class="fab fa-whatsapp"></i>
+          <span class="hide-mobile">WhatsApp</span>
+        </button>
+        <div class="hamburger">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <div class="mobile-menu">
+    <a href="index.html">Home</a>
+    <a href="products.html">Products</a>
+    <a href="about.html">About</a>
+    <a href="blog.html">Blog</a>
+    <a href="contact.html">Contact</a>
+    <button class="btn btn-whatsapp" data-whatsapp>
+      <i class="fab fa-whatsapp"></i> WhatsApp
+    </button>
+  </div>
+
+  <section class="page-hero">
+    <h1 class="page-title">OUR COLLECTION</h1>
+    <p class="breadcrumb">
+      <a href="index.html">Home</a> / Products
+    </p>
+  </section>
+
+  <div class="filter-bar">
+    <button class="filter-btn active" data-filter="all">All</button>
+    <button class="filter-btn" data-filter="disposable">Disposables</button>
+    <button class="filter-btn" data-filter="pod">Pod Systems</button>
+    <button class="filter-btn" data-filter="eliquid">E-Liquids</button>
+    <button class="filter-btn" data-filter="accessories">Accessories</button>
+  </div>
+
+  <section class="products-section">
+    <div class="products-grid">
+      <a href="product-detail.html" class="product-card fade-in-up" data-category="disposable">
+        <span class="product-tag tag-bestseller">BESTSELLER</span>
+        <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400&q=80" alt="Elf Bar Raya D3" class="product-image">
+        <div class="product-body">
+          <h3 class="product-name">Elf Bar Raya D3</h3>
+          <p class="product-flavor">Mango Ice</p>
+          <span class="product-puffs">25,000 Puffs</span>
+          <div class="product-price">₹2,499</div>
+          <button class="btn btn-whatsapp product-btn" data-whatsapp="Hi%2C%20I%27m%20interested%20in%20Elf%20Bar%20Raya%20D3">
+            <i class="fab fa-whatsapp"></i> Enquire on WhatsApp
+          </button>
+        </div>
+      </a>
+      <a href="product-detail.html" class="product-card fade-in-up" data-category="disposable">
+        <span class="product-tag tag-new">NEW</span>
+        <img src="https://images.unsplash.com/photo-1571091718767-18b5b1457add?w=400&q=80" alt="IGET Soul B40000" class="product-image">
+        <div class="product-body">
+          <h3 class="product-name">IGET Soul B40000</h3>
+          <p class="product-flavor">Strawberry Kiwi</p>
+          <span class="product-puffs">40,000 Puffs</span>
+          <div class="product-price">₹2,999</div>
+          <button class="btn btn-whatsapp product-btn" data-whatsapp="Hi%2C%20I%27m%20interested%20in%20IGET%20Soul%20B40000">
+            <i class="fab fa-whatsapp"></i> Enquire on WhatsApp
+          </button>
+        </div>
+      </a>
+      <a href="product-detail.html" class="product-card fade-in-up" data-category="disposable">
+        <span class="product-tag tag-hot">HOT</span>
+        <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=400&q=80" alt="Nasty Bar 8500" class="product-image">
+        <div class="product-body">
+          <h3 class="product-name">Nasty Bar 8500</h3>
+          <p class="product-flavor">Passion Fruit</p>
+          <span class="product-puffs">8,500 Puffs</span>
+          <div class="product-price">₹1,850</div>
+          <button class="btn btn-whatsapp product-btn" data-whatsapp="Hi%2C%20I%27m%20interested%20in%20Nasty%20Bar%208500">
+            <i class="fab fa-whatsapp"></i> Enquire on WhatsApp
+          </button>
+        </div>
+      </a>
+      <a href="product-detail.html" class="product-card fade-in-up" data-category="pod">
+        <span class="product-tag tag-premium">PREMIUM</span>
+        <img src="https://images.unsplash.com/photo-1585386959984-a4155224a1ad?w=400&q=80" alt="Uwell Caliburn G4" class="product-image">
+        <div class="product-body">
+          <h3 class="product-name">Uwell Caliburn G4</h3>
+          <p class="product-flavor">Pod System</p>
+          <span class="product-puffs">Device</span>
+          <div class="product-price">₹3,499</div>
+          <button class="btn btn-whatsapp product-btn" data-whatsapp="Hi%2C%20I%27m%20interested%20in%20Uwell%20Caliburn%20G4">
+            <i class="fab fa-whatsapp"></i> Enquire on WhatsApp
+          </button>
+        </div>
+      </a>
+      <a href="product-detail.html" class="product-card fade-in-up" data-category="pod">
+        <span class="product-tag tag-popular">POPULAR</span>
+        <img src="https://images.unsplash.com/photo-1491553895911-0055eca6402d?w=400&q=80" alt="Vaporesso Luxe QS" class="product-image">
+        <div class="product-body">
+          <h3 class="product-name">Vaporesso Luxe QS</h3>
+          <p class="product-flavor">Pod System</p>
+          <span class="product-puffs">Device</span>
+          <div class="product-price">₹3,499</div>
+          <button class="btn btn-whatsapp product-btn" data-whatsapp="Hi%2C%20I%27m%20interested%20in%20Vaporesso%20Luxe%20QS">
+            <i class="fab fa-whatsapp"></i> Enquire on WhatsApp
+          </button>
+        </div>
+      </a>
+      <a href="product-detail.html" class="product-card fade-in-up" data-category="eliquid">
+        <span class="product-tag tag-smooth">SMOOTH</span>
+        <img src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?w=400&q=80" alt="Pod Salt Mango" class="product-image">
+        <div class="product-body">
+          <h3 class="product-name">Pod Salt Mango</h3>
+          <p class="product-flavor">Nic Salt</p>
+          <span class="product-puffs">50mg</span>
+          <div class="product-price">₹1,600</div>
+          <button class="btn btn-whatsapp product-btn" data-whatsapp="Hi%2C%20I%27m%20interested%20in%20Pod%20Salt%20Mango">
+            <i class="fab fa-whatsapp"></i> Enquire on WhatsApp
+          </button>
+        </div>
+      </a>
+      <a href="product-detail.html" class="product-card fade-in-up" data-category="disposable">
+        <span class="product-tag tag-icy">ICY</span>
+        <img src="https://images.unsplash.com/photo-1550583724-b2692b85b150?w=400&q=80" alt="Elf Bar Ice King" class="product-image">
+        <div class="product-body">
+          <h3 class="product-name">Elf Bar Ice King</h3>
+          <p class="product-flavor">Blueberry Ice</p>
+          <span class="product-puffs">30,000 Puffs</span>
+          <div class="product-price">₹2,699</div>
+          <button class="btn btn-whatsapp product-btn" data-whatsapp="Hi%2C%20I%27m%20interested%20in%20Elf%20Bar%20Ice%20King">
+            <i class="fab fa-whatsapp"></i> Enquire on WhatsApp
+          </button>
+        </div>
+      </a>
+      <a href="product-detail.html" class="product-card fade-in-up" data-category="accessories">
+        <span class="product-tag tag-luxury">LUXURY</span>
+        <img src="https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?w=400&q=80" alt="IQOS Iluma One" class="product-image">
+        <div class="product-body">
+          <h3 class="product-name">IQOS Iluma One</h3>
+          <p class="product-flavor">Heated Tobacco</p>
+          <span class="product-puffs">Device</span>
+          <div class="product-price">₹12,500</div>
+          <button class="btn btn-whatsapp product-btn" data-whatsapp="Hi%2C%20I%27m%20interested%20in%20IQOS%20Iluma%20One">
+            <i class="fab fa-whatsapp"></i> Enquire on WhatsApp
+          </button>
+        </div>
+      </a>
+      <a href="product-detail.html" class="product-card fade-in-up hidden" data-category="disposable">
+        <span class="product-tag tag-bestseller">BESTSELLER</span>
+        <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400&q=80" alt="Elf Bar Raya D1" class="product-image">
+        <div class="product-body">
+          <h3 class="product-name">Elf Bar Raya D1</h3>
+          <p class="product-flavor">Peach Ice</p>
+          <span class="product-puffs">13,000 Puffs</span>
+          <div class="product-price">₹2,200</div>
+          <button class="btn btn-whatsapp product-btn" data-whatsapp="Hi%2C%20I%27m%20interested%20in%20Elf%20Bar%20Raya%20D1">
+            <i class="fab fa-whatsapp"></i> Enquire on WhatsApp
+          </button>
+        </div>
+      </a>
+      <a href="product-detail.html" class="product-card fade-in-up hidden" data-category="pod">
+        <span class="product-tag tag-new">NEW</span>
+        <img src="https://images.unsplash.com/photo-1585386959984-a4155224a1ad?w=400&q=80" alt="JUUL Basic Kit" class="product-image">
+        <div class="product-body">
+          <h3 class="product-name">JUUL Basic Kit</h3>
+          <p class="product-flavor">Starter Kit</p>
+          <span class="product-puffs">Device</span>
+          <div class="product-price">₹2,999</div>
+          <button class="btn btn-whatsapp product-btn" data-whatsapp="Hi%2C%20I%27m%20interested%20in%20JUUL%20Basic%20Kit">
+            <i class="fab fa-whatsapp"></i> Enquire on WhatsApp
+          </button>
+        </div>
+      </a>
+      <a href="product-detail.html" class="product-card fade-in-up hidden" data-category="eliquid">
+        <span class="product-tag tag-popular">POPULAR</span>
+        <img src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?w=400&q=80" alt="Pod Salt Blue Razz" class="product-image">
+        <div class="product-body">
+          <h3 class="product-name">Pod Salt Blue Razz</h3>
+          <p class="product-flavor">Blue Raspberry</p>
+          <span class="product-puffs">50mg</span>
+          <div class="product-price">₹1,600</div>
+          <button class="btn btn-whatsapp product-btn" data-whatsapp="Hi%2C%20I%27m%20interested%20in%20Pod%20Salt%20Blue%20Razz">
+            <i class="fab fa-whatsapp"></i> Enquire on WhatsApp
+          </button>
+        </div>
+      </a>
+      <a href="product-detail.html" class="product-card fade-in-up hidden" data-category="disposable">
+        <span class="product-tag tag-hot">HOT</span>
+        <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=400&q=80" alt="Nasty Bar 8500 Cola" class="product-image">
+        <div class="product-body">
+          <h3 class="product-name">Nasty Bar 8500 Cola</h3>
+          <p class="product-flavor">Cola Ice</p>
+          <span class="product-puffs">8,500 Puffs</span>
+          <div class="product-price">₹1,850</div>
+          <button class="btn btn-whatsapp product-btn" data-whatsapp="Hi%2C%20I%27m%20interested%20in%20Nasty%20Bar%208500%20Cola">
+            <i class="fab fa-whatsapp"></i> Enquire on WhatsApp
+          </button>
+        </div>
+      </a>
+    </div>
+    <div class="load-more-container">
+      <button class="btn btn-outline load-more-btn">Load More</button>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <span class="footer-logo">THE SMOKE STORE</span>
+        <p class="footer-tagline">Elevate Your Experience</p>
+        <div class="footer-social">
+          <a href="https://instagram.com/thesmokestore.in" target="_blank" aria-label="Instagram">
+            <i class="fab fa-instagram"></i>
+          </a>
+          <a href="https://wa.me/919876543210" target="_blank" aria-label="WhatsApp">
+            <i class="fab fa-whatsapp"></i>
+          </a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <a href="index.html">Home</a>
+        <a href="products.html">Products</a>
+        <a href="about.html">About</a>
+        <a href="blog.html">Blog</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div class="footer-col">
+        <h4>Categories</h4>
+        <a href="products.html?category=disposable">Disposable</a>
+        <a href="products.html?category=pod">Pod Systems</a>
+        <a href="products.html?category=eliquid">E-Liquids</a>
+        <a href="products.html?category=accessories">Accessories</a>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <p>Bengaluru, Karnataka, India</p>
+        <p>+91 98765 43210</p>
+        <p>@thesmokestore.in</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p class="footer-disclaimer">© 2025 The Smoke Store. For adults 21+ only. This product contains nicotine and is addictive. Not for sale to minors. This website does not facilitate direct online purchase. All inquiries are handled via WhatsApp. The Smoke Store does not sell to minors.</p>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
